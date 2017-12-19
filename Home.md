@@ -23,7 +23,7 @@
 - [x] [LMG](LMG)
 - [x] [SAW](SAW)
 
-## [Tier List](Weapon%20Tiers/README)
+## [Tier List](Weapon-Tiers-Documentation)
 
 * Conventional
 * Laser
