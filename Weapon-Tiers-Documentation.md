@@ -1,4 +1,3 @@
-# Weapon Tiers Documentation
 ## Weapon List:
 ## Tier List
 ### [Conventional](Conventional.md)
