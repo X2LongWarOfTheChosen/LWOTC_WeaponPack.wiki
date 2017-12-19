@@ -3,7 +3,7 @@
 
 ### Rifles
 
-- [x] [SMG](/SMG)
+- [x] [SMG](SMG)
 - [x] [Carbine](/Carbine)
 - [x] [Assault Rifle](/AssaultRifle)
 - [x] [Battle Rifle](/BattleRifle)
