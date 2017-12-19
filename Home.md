@@ -3,27 +3,27 @@
 
 ### Rifles
 
-- [x] [SMG](SMG.md)
-- [x] [Carbine](Carbine.md)
-- [x] [Assault Rifle](AssaultRifle.md)
-- [x] [Battle Rifle](BattleRifle.md)
+- [x] [SMG](/SMG)
+- [x] [Carbine](/Carbine)
+- [x] [Assault Rifle](/AssaultRifle)
+- [x] [Battle Rifle](/BattleRifle)
 
 ### Shotguns
 
-- [x] [Shotgun](Shotgun.md)
+- [x] [Shotgun](/Shotgun)
 
 ### Sniper Rifles
 
-- [x] [Marksman Rifle](MarksmanRifle.md)
-- [x] [Sniper Rifle](SniperRifle.md)
+- [x] [Marksman Rifle](/MarksmanRifle)
+- [x] [Sniper Rifle](/SniperRifle)
 
 ### Machine Guns
 
-- [x] [Cannon](Cannon.md)
-- [x] [LMG](LMG.md)
-- [x] [SAW](SAW.md)
+- [x] [Cannon](/Cannon)
+- [x] [LMG](/LMG)
+- [x] [SAW](/SAW)
 
-## [Tier List](Weapon%20Tiers/README.md)
+## [Tier List](/Weapon%20Tiers/README)
 
 * Conventional
 * Laser
